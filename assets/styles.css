@@ -1,11 +1,11 @@
 /* ===== Firma Kamieniarsko-Betoniarska Bartnicki - strona pokazowa =====
    Szata graficzna, UI i przejścia wg wzoru kmk-dachy.pl (jasny układ editorial,
-   grafit + biel, akcent: głęboka czerwień, punktowo złoto). Krój: Poppins. */
+   grafit + biel, akcent: głęboki błękit, punktowo złoto). Krój: Poppins. */
 
 :root{
-  --brand:#b21e28;        /* główny akcent */
-  --brand-d:#8f1720;      /* ciemniejszy do hover */
-  --brand-dd:#6d1017;     /* najciemniejszy */
+  --brand:#1c5bb8;        /* główny akcent */
+  --brand-d:#164796;      /* ciemniejszy do hover */
+  --brand-dd:#0f3470;     /* najciemniejszy */
   --gold:#d9a441;         /* punktowy ciepły akcent (wyróżnik w hero) */
   --ink:#17181c;          /* nagłówki / tekst mocny */
   --ink-soft:#39404a;     /* tekst akapitów */
@@ -13,7 +13,7 @@
   --line:#e7e7ea;         /* obramowania */
   --bg:#ffffff;
   --bg-soft:#f6f6f7;      /* jasne tło sekcji */
-  --bg-tint:#fbf1f1;      /* delikatny czerwony tint */
+  --bg-tint:#eef4fc;      /* delikatny niebieski tint */
   --char:#17181c;         /* sekcje ciemne */
   --white:#fff;
   --radius:14px;
@@ -43,7 +43,7 @@ h3{font-size:1.24rem}
 section{position:relative}
 
 .eyebrow{display:inline-block;font-family:var(--fh);font-weight:700;text-transform:uppercase;letter-spacing:.15em;font-size:.75rem;color:var(--brand);margin-bottom:14px}
-.eyebrow-light{color:#f0c9cb}
+.eyebrow-light{color:#c9dbf5}
 .head{max-width:730px;margin-bottom:44px}
 .head.center{margin-left:auto;margin-right:auto;text-align:center}
 .head p{color:var(--muted);margin-top:14px;font-size:1.08rem}
@@ -55,11 +55,11 @@ section{position:relative}
 .btn-lg{padding:16px 30px;font-size:1.04rem}
 .btn-block{width:100%}
 .btn-accent{background:var(--brand);color:#fff;border-color:var(--brand)}
-.btn-accent:hover{background:var(--brand-d);border-color:var(--brand-d);transform:translateY(-2px);box-shadow:0 12px 26px -12px rgba(178,30,40,.6)}
+.btn-accent:hover{background:var(--brand-d);border-color:var(--brand-d);transform:translateY(-2px);box-shadow:0 12px 26px -12px rgba(28,91,184,.6)}
 .btn-primary{background:var(--ink);color:#fff;border-color:var(--ink)}
 .btn-primary:hover{background:#000;border-color:#000;transform:translateY(-2px);box-shadow:0 12px 26px -14px rgba(20,20,24,.6)}
 .btn-light{background:#fff;color:var(--brand);border-color:#fff}
-.btn-light:hover{background:#fbecec;border-color:#fbecec;transform:translateY(-2px);box-shadow:0 12px 26px -14px rgba(20,20,24,.6)}
+.btn-light:hover{background:#e9f0fb;border-color:#e9f0fb;transform:translateY(-2px);box-shadow:0 12px 26px -14px rgba(20,20,24,.6)}
 .btn-outline{background:transparent;color:var(--ink);border-color:var(--line)}
 .btn-outline:hover{background:#fff;border-color:var(--brand);color:var(--brand);transform:translateY(-2px);box-shadow:0 12px 26px -14px rgba(20,20,24,.35)}
 .btn-ghost-light{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.55);backdrop-filter:blur(4px)}
@@ -130,7 +130,7 @@ section{position:relative}
 .pagehead>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
 .pagehead::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(18,19,23,.92),rgba(20,20,24,.55));z-index:1}
 .pagehead .wrap{position:relative;z-index:2;padding:52px 24px}
-.pagehead .eyebrow{color:#f0c9cb}
+.pagehead .eyebrow{color:#c9dbf5}
 .pagehead h1{color:#fff;margin-bottom:0;font-size:clamp(1.95rem,4.4vw,2.9rem)}
 .pagehead p{color:#eceef1;max-width:680px;margin-top:12px;font-size:1.06rem}
 
@@ -243,7 +243,7 @@ a.ci-row:hover{border-color:var(--brand);background:var(--bg-tint)}
 .cf-title{font-family:var(--fh);font-weight:700;font-size:1.2rem;margin-bottom:18px;color:var(--ink)}
 .contact-form label{display:block;font-size:.9rem;font-weight:600;color:var(--ink-soft);margin-bottom:16px}
 .contact-form input,.contact-form textarea{width:100%;margin-top:7px;padding:13px 15px;border:1.5px solid var(--line);border-radius:10px;font-family:var(--ff);font-size:1rem;color:var(--ink);background:var(--bg-soft);transition:.15s;resize:vertical}
-.contact-form input:focus,.contact-form textarea:focus{outline:none;border-color:var(--brand);background:#fff;box-shadow:0 0 0 3px rgba(178,30,40,.12)}
+.contact-form input:focus,.contact-form textarea:focus{outline:none;border-color:var(--brand);background:#fff;box-shadow:0 0 0 3px rgba(28,91,184,.12)}
 .cf-note{margin-top:12px;font-size:.8rem;color:var(--muted)}
 .map{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-s);height:360px;display:block}
 .map iframe{width:100%;height:100%;border:0;display:block}
@@ -262,7 +262,7 @@ a.ci-row:hover{border-color:var(--brand);background:var(--bg-tint)}
 .prose .lead{font-size:1.2rem;color:var(--ink);font-weight:500;line-height:1.55;margin-bottom:26px}
 .prose h2{margin:44px 0 16px;font-size:clamp(1.5rem,2.6vw,2rem)}
 .prose h2:first-child{margin-top:0}
-.prose a:not(.btn){color:var(--brand);font-weight:600;text-decoration:underline;text-underline-offset:2px;text-decoration-color:rgba(178,30,40,.35)}
+.prose a:not(.btn){color:var(--brand);font-weight:600;text-decoration:underline;text-underline-offset:2px;text-decoration-color:rgba(28,91,184,.35)}
 .prose a:not(.btn):hover{text-decoration-color:var(--brand)}
 .prose strong{color:var(--ink);font-weight:700}
 .prose figure{margin:8px 0 24px}
